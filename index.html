@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Mania</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="shortcut icon" type="image/x-icon" href="Game1Logo.png">
+</head>
+<body>
+    <!-- Parent Container -->
+    <div class="container">
+        <h1>Click the Color Game</h1>
+        <p>Target Color : <span id="targetColor">Red</span></p>
+        <p>Score : <span id="score">0</span> | Time Left : <span id="timer">2:00</span></p>
+
+        <!-- Color Tiles -->
+        <div id="gameGrid">
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        </div>
+
+        <!-- Overlay Containers (Win/Lose) -->
+        <div id="congratsOverlay" class="overlay">
+            Congratulations! You Win.
+            <button id="restartGameOverlay" class="overlay-button">Restart Game</button>
+        </div>
+        <div id="loseOverlay" class="overlay lose-overlay">
+            You Lose! Time Up.
+            <button id="restartGameOverlayLose" class="overlay-button">Restart Game</button>
+        </div>
+
+        <!-- Audio Files -->
+        <!-- Background Music -->
+        <audio id="backgroundMusic" loop>
+            <source src="./music/background_music.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Win Music -->
+        <audio id="winMusic">
+            <source src="./music/win.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Lose Music -->
+        <audio id="loseMusic">
+            <source src="./music/you-lose-game-sound.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Correct Music -->
+        <audio id="correctMusic">
+            <source src="./music/correct.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Incorrect Music -->
+        <audio id="incorrectMusic">
+            <source src="./music/wrong-answer.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
